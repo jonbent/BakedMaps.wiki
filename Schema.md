@@ -23,6 +23,7 @@
 | id | bigint | primary_key |
 | name | string | indexed |
 | slug | string | indexed, unique |
+| dispensary_id | bigint | |
 | product_type | string | indexed, unique |
 
 # `deals`
