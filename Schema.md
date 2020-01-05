@@ -41,5 +41,19 @@
 | id | bigint | primary_key |
 | title | string | |
 | body | text | |
+| user_id | bigint | indexed, foreign_key | 
 | reviewable_id | bigint | indexed, polymorphic |
 | reviewable_type | string | |
+
+# `favorites`
+| **column name** | **data type** | **details** |
+|---|---|---|
+| user_id | bigint | indexed, foreign_key |
+| favoriteable_id | bigint | indexed, polymorphic |
+| favoriteable_type | string | |
+
+# `following`
+| **column name** | **data type** | **details** |
+|---|---|---|
+| follower_id | bigint | indexed, foreign_key |
+| user_id | bigint | indexed, polymorphic |
