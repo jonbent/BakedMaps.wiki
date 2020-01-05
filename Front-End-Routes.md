@@ -21,7 +21,7 @@ Main Components are rendered under the following routes:
   * `BakeryIndex`
     * `BakeryIndexItem`
 
-`bakeries/:bakerySlug`
+`/bakeries/:bakerySlug`
 * BakeryHeader
 * ProductIndex
   * ProductIndexItem
