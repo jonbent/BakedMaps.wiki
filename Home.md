@@ -1,1 +1,5 @@
-Welcome to the weedmaps wiki!
+Welcome to the bakedmaps wiki!
+
+BakedMaps Design Documents
+---
+* [Schema](/)
