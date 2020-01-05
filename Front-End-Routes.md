@@ -14,11 +14,13 @@ Main Components are rendered under the following routes:
     * `BakerySliderItem`
   * `DealSliderIndex`
     * `DealSliderItem`
+
 `/bakeries`
 * `BakerySearch`
   * `BakeryMap`
   * `BakeryIndex`
     * `BakeryIndexItem`
+
 `bakeries/:bakerySlug`
 * BakeryHeader
 * ProductIndex
@@ -26,6 +28,7 @@ Main Components are rendered under the following routes:
 * Deals
   * DealDescription
 * BakeryReviews
+
 `/deals`
 * `DealIndex`
   * `DealIndexItem`
