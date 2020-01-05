@@ -1,4 +1,4 @@
-Welcome to the bakedmaps wiki!
+Welcome to the BakedMaps wiki!
 
 BakedMaps Design Documents
 ---
