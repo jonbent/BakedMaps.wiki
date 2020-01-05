@@ -3,8 +3,9 @@
   entities: {
     bakeries: {
       // key is bakery id from api
-      1: {
-        _id: 1, 
+      [slug]: {
+        id: 1
+        _id: 123, 
         slug: "bakery-name",
         name: "Bakery Name",
         state: "California",
@@ -18,11 +19,10 @@
         todays_hours: "10:00AM-8:00PM",
       }
     },
-    cookies: {
-      // key is cookie id from api
-      1: {
+    products: {
+      // key is product id from api
+      [slug]: {
         id: 1,
-        
         name: "Sugar Cookie",
         slug: "sugar-cookie",
         avatar-image: "/path/sugar-cookie.jpg",
@@ -37,8 +37,26 @@
           min: 45,
           max: 45
         }
-        
-      }
+      },
+      // etc...
+    },
+    deals: {
+      [slug]: {
+        _id: 1,
+        slug: "deal-name",
+        name: "Deal Name",
+        listing: {
+          slug: "bakery-name",
+          name: "Bakery Name",
+          _id: 123,
+          state: "California",
+          city: "San Francisco",
+          listing_type: "delivery",
+          lat: float,
+          long: float
+        }
+      },
+      /// etc...
     }
   },
   session: {
