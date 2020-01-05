@@ -8,6 +8,7 @@
 **`users`**
 
 * `POST /api/users - sign up`
+* `GET /api/users/:username - get extra user information`
 
 **`session`**
 
