@@ -2,7 +2,7 @@ Welcome to the BakedMaps wiki!
 
 BakedMaps Design Documents
 ---
-[BakedMaps Live]()
+[BakedMaps Live](http://www.jon.ltd)
 * [MVP List](MVP-List)
 * [Schema](Schema)
 * [Backend Routes](Backend-Routes)
