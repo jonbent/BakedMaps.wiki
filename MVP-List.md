@@ -1,6 +1,6 @@
 # MVP List
 
-BakedMaps, a WeedMaps clone, is baked goods finder. It displays bakeries in your area, and their menu items.
+BakedMaps, a WeedMaps clone, is a baked goods finder. It displays bakeries in your area, and their menu items.
 
 **1. Hosting on Personal Server (01/06/2019)**
 
